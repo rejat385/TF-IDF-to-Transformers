@@ -1,0 +1,17 @@
+approach: lstm
+batch_size: 64
+epochs: 25
+ffnn_dropout: 0.150780588388443
+ffnn_hidden: 512
+fraction_layers_to_finetune: 0.5383411645889282
+lr: 0.0001940564688993618
+lstm_bidirectional: true
+lstm_dropout: 0.15862753987312317
+lstm_emb_dim: 256
+lstm_hidden_dim: 128
+lstm_num_layers: 3
+optimizer_name: sgd
+token_length: 512
+vector_size: 50
+warmup_steps: 9
+weight_decay: 0.017101889476180077

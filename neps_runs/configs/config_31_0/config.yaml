@@ -1,0 +1,17 @@
+approach: tfidf
+batch_size: 32
+epochs: 8
+ffnn_dropout: 0.4140391945838928
+ffnn_hidden: 128
+fraction_layers_to_finetune: 0.6264954209327698
+lr: 0.00018277041090186685
+lstm_bidirectional: false
+lstm_dropout: 0.28716588020324707
+lstm_emb_dim: 1024
+lstm_hidden_dim: 128
+lstm_num_layers: 1
+optimizer_name: sgd
+token_length: 128
+vector_size: 100
+warmup_steps: 3
+weight_decay: 0.0036391871981322765

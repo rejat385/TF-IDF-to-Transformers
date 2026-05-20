@@ -1,0 +1,16 @@
+cost: null
+err: '[Errno 2] No such file or directory: ''data/glove.6B.100d.txt'''
+evaluation_duration: 0.37467188099981286
+extra: {}
+learning_curve: null
+objective_to_minimize: null
+reported_as: crashed
+tb: "Traceback (most recent call last):\n  File \"/content/neps/neps/state/pipeline_eval.py\",
+  line 383, in _eval_trial\n    user_result = fn(**kwargs, **trial.config)\n                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n
+  \ File \"/content/drive/MyDrive/AutoML/hpo_tuning_code_v1/neps_text_hpo_logged.py\",
+  line 119, in run_pipeline\n    val_err = regressor_obj.fit(\n              ^^^^^^^^^^^^^^^^^^\n
+  \ File \"/content/drive/MyDrive/AutoML/hpo_tuning_code_v1/automl/core.py\", line
+  223, in fit\n    w2v_model = load_glove_txt(\"data/glove.6B.100d.txt\")\n                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n
+  \ File \"/content/drive/MyDrive/AutoML/hpo_tuning_code_v1/automl/core.py\", line
+  211, in load_glove_txt\n    with open(path, 'r', encoding='utf-8') as f:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError:
+  [Errno 2] No such file or directory: 'data/glove.6B.100d.txt'\n"

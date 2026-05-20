@@ -1,0 +1,17 @@
+approach: word2vec
+batch_size: 64
+epochs: 25
+ffnn_dropout: 0.36414843797683716
+ffnn_hidden: 512
+fraction_layers_to_finetune: 0.9953513145446777
+lr: 0.00015432259533554316
+lstm_bidirectional: false
+lstm_dropout: 0.1946679651737213
+lstm_emb_dim: 512
+lstm_hidden_dim: 256
+lstm_num_layers: 2
+optimizer_name: adamw
+token_length: 256
+vector_size: 100
+warmup_steps: 8
+weight_decay: 0.0019658049568533897

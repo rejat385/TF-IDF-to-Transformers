@@ -1,0 +1,17 @@
+approach: word2vec
+batch_size: 64
+epochs: 8
+ffnn_dropout: 0.16230884194374084
+ffnn_hidden: 8
+fraction_layers_to_finetune: 0.7407615184783936
+lr: 0.006315036676824093
+lstm_bidirectional: true
+lstm_dropout: 0.12289115786552429
+lstm_emb_dim: 128
+lstm_hidden_dim: 1024
+lstm_num_layers: 1
+optimizer_name: sgd
+token_length: 512
+vector_size: 50
+warmup_steps: 11
+weight_decay: 0.0069092148914933205

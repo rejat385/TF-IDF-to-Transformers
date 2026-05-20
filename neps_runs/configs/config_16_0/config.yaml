@@ -1,0 +1,17 @@
+approach: transformer
+batch_size: 32
+epochs: 8
+ffnn_dropout: 0.44179266691207886
+ffnn_hidden: 64
+fraction_layers_to_finetune: 0.6648244857788086
+lr: 0.00014543294673785567
+lstm_bidirectional: false
+lstm_dropout: 0.11496782302856445
+lstm_emb_dim: 1024
+lstm_hidden_dim: 512
+lstm_num_layers: 1
+optimizer_name: sgd
+token_length: 256
+vector_size: 50
+warmup_steps: 9
+weight_decay: 0.0026170031633228064

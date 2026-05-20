@@ -1,0 +1,28 @@
+cost: null
+err: mat1 and mat2 shapes cannot be multiplied (32x1024 and 2048x3)
+evaluation_duration: 4.305294112999945
+extra: {}
+learning_curve: null
+objective_to_minimize: null
+reported_as: crashed
+tb: "Traceback (most recent call last):\n  File \"/content/neps/neps/state/pipeline_eval.py\",
+  line 383, in _eval_trial\n    user_result = fn(**kwargs, **trial.config)\n                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n
+  \ File \"/content/drive/MyDrive/AutoML/hpo_tuning_code_v1/neps_text_hpo_logged.py\",
+  line 119, in run_pipeline\n    val_err = regressor_obj.fit(\n              ^^^^^^^^^^^^^^^^^^\n
+  \ File \"/content/drive/MyDrive/AutoML/hpo_tuning_code_v1/automl/core.py\", line
+  317, in fit\n    val_acc = self._train_loop(\n              ^^^^^^^^^^^^^^^^^\n
+  \ File \"/content/drive/MyDrive/AutoML/hpo_tuning_code_v1/automl/core.py\", line
+  418, in _train_loop\n    outputs, labels = self.model(**inputs), inputs[\"labels\"]\n
+  \                     ^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.11/dist-packages/torch/nn/modules/module.py\",
+  line 1736, in _wrapped_call_impl\n    return self._call_impl(*args, **kwargs)\n
+  \          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.11/dist-packages/torch/nn/modules/module.py\",
+  line 1747, in _call_impl\n    return forward_call(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n
+  \ File \"/content/drive/MyDrive/AutoML/hpo_tuning_code_v1/automl/models.py\", line
+  56, in forward\n    logits = self.fc(h_final)\n             ^^^^^^^^^^^^^^^^\n  File
+  \"/usr/local/lib/python3.11/dist-packages/torch/nn/modules/module.py\", line 1736,
+  in _wrapped_call_impl\n    return self._call_impl(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n
+  \ File \"/usr/local/lib/python3.11/dist-packages/torch/nn/modules/module.py\", line
+  1747, in _call_impl\n    return forward_call(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n
+  \ File \"/usr/local/lib/python3.11/dist-packages/torch/nn/modules/linear.py\", line
+  125, in forward\n    return F.linear(input, self.weight, self.bias)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError:
+  mat1 and mat2 shapes cannot be multiplied (32x1024 and 2048x3)\n"

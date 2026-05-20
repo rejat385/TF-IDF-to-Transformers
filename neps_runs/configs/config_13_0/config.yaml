@@ -1,0 +1,17 @@
+approach: lstm
+batch_size: 32
+epochs: 8
+ffnn_dropout: 0.23058146238327026
+ffnn_hidden: 128
+fraction_layers_to_finetune: 0.7367862462997437
+lr: 0.00017644744366407394
+lstm_bidirectional: false
+lstm_dropout: 0.3948657810688019
+lstm_emb_dim: 1024
+lstm_hidden_dim: 256
+lstm_num_layers: 1
+optimizer_name: adamw
+token_length: 256
+vector_size: 50
+warmup_steps: 4
+weight_decay: 0.0019320104038342834

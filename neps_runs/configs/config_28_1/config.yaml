@@ -1,0 +1,17 @@
+approach: tfidf
+batch_size: 64
+epochs: 25
+ffnn_dropout: 0.4657931923866272
+ffnn_hidden: 128
+fraction_layers_to_finetune: 0.7569468021392822
+lr: 0.0023963197600096464
+lstm_bidirectional: true
+lstm_dropout: 0.22856175899505615
+lstm_emb_dim: 128
+lstm_hidden_dim: 512
+lstm_num_layers: 3
+optimizer_name: adamw
+token_length: 128
+vector_size: 50
+warmup_steps: 15
+weight_decay: 0.008044748567044735

@@ -1,0 +1,5 @@
+info:
+  eta: 3
+  sample_prior_first: false
+  sampler: uniform
+name: hyperband

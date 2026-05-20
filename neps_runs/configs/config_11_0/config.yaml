@@ -1,0 +1,17 @@
+approach: transformer
+batch_size: 64
+epochs: 8
+ffnn_dropout: 0.3801739513874054
+ffnn_hidden: 64
+fraction_layers_to_finetune: 0.5991383790969849
+lr: 0.00024065328761935234
+lstm_bidirectional: false
+lstm_dropout: 0.43589434027671814
+lstm_emb_dim: 1024
+lstm_hidden_dim: 128
+lstm_num_layers: 3
+optimizer_name: adamw
+token_length: 128
+vector_size: 50
+warmup_steps: 9
+weight_decay: 0.06826373189687729

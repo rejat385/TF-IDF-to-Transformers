@@ -1,0 +1,10 @@
+cost: 6093.416984796524
+err: null
+evaluation_duration: 6093.4317212470005
+extra:
+  pid: 17142
+learning_curve:
+- 0.12862198686642035
+objective_to_minimize: 0.12862198686642035
+reported_as: success
+tb: null
